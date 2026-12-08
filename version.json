@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.0.4",
+  "versionCode": 25,
+  "versionName": "2.0.5",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "SOS mode: 5-second cancel window, alarm siren + torch strobe, SMS/WhatsApp/location, sequential calls, lock-screen voice cancel"
+  "changelog": "SOS trigger ab broad hai (khatre/problem/SMS bhej/help), voice+typed dono me pehle intercept, trigger_sos tool, clean state reset aur full-screen alert"
 }
