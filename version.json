@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.0.3",
+  "versionCode": 24,
+  "versionName": "2.0.4",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "भाषा लॉक, short-word switch और mid-conversation drift का स्थायी फिक्स; [LANG-DBG] लॉगिंग जोड़ी गई"
+  "changelog": "SOS mode: 5-second cancel window, alarm siren + torch strobe, SMS/WhatsApp/location, sequential calls, lock-screen voice cancel"
 }
