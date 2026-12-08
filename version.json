@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.0.6",
+  "versionCode": 27,
+  "versionName": "2.0.7",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "ForegroundServiceDidNotStartInTimeException fix: startForeground onCreate/onStartCommand ke sabse shuru me, safe notification fallback aur clean failure handling"
+  "changelog": "Removed the experimentally added SOS mode and its UI/storage/trigger/tool flow; restored stable state with language-lock and foreground-service fixes"
 }
