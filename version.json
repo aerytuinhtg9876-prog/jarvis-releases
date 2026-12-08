@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.0.5",
+  "versionCode": 26,
+  "versionName": "2.0.6",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "SOS trigger ab broad hai (khatre/problem/SMS bhej/help), voice+typed dono me pehle intercept, trigger_sos tool, clean state reset aur full-screen alert"
+  "changelog": "ForegroundServiceDidNotStartInTimeException fix: startForeground onCreate/onStartCommand ke sabse shuru me, safe notification fallback aur clean failure handling"
 }
