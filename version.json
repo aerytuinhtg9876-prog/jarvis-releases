@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.0.7",
+  "versionCode": 28,
+  "versionName": "2.0.8",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "Removed the experimentally added SOS mode and its UI/storage/trigger/tool flow; restored stable state with language-lock and foreground-service fixes"
+  "changelog": "Wake/clap fixes: background survival, continuous listener, dynamic noise floor, clap+wake lock, strict word match, offline TTS notice, re-arm after session/boot"
 }
