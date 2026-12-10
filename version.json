@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.0.8",
+  "versionCode": 29,
+  "versionName": "2.0.9",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "Wake/clap fixes: background survival, continuous listener, dynamic noise floor, clap+wake lock, strict word match, offline TTS notice, re-arm after session/boot"
+  "changelog": "WhatsApp Auto Reply fixes + YouTube report"
 }
