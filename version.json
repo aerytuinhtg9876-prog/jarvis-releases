@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.0.9",
+  "versionCode": 33,
+  "versionName": "2.0.12",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "WhatsApp Auto Reply fixes + YouTube report"
+  "changelog": "Multi-step agent loop: one command can run several tools in sequence (song in background, WhatsApp, alarm/reminder), result of each step guides the next, ambiguous contacts are asked before sending/calling, final summary of what was done."
 }
