@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.0.12",
+  "versionCode": 34,
+  "versionName": "2.0.13",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "Multi-step agent loop: one command can run several tools in sequence (song in background, WhatsApp, alarm/reminder), result of each step guides the next, ambiguous contacts are asked before sending/calling, final summary of what was done."
+  "changelog": "Weather tool: asks for village/city name first when no place is given (no GPS), resolves Hindi place names via Open-Meteo geocoding (with transliteration fallback), asks district/state when multiple places match, speaks current weather plus today/next 3 days in short Hindi with one advice line."
 }
