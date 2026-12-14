@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "2.0.14",
+  "versionCode": 22,
+  "versionName": "2.0.2",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "Call announce: speaks \"[name] का कॉल आ रहा है, उठाऊँ?\" for incoming calls (contact name or unknown number), answers with speaker on when you say haan/utha and declines on kaat de/nahi, re-asks once after 10s then stays quiet (~20s) and restores the ringtone, ducks ringtone while listening, asks for mic/phone/contact permissions, and runs in the background via foreground service, phone-state receiver and call-screening service. Settings has an on/off switch."
+  "changelog": "Accessibility click verified: multi-method taps, screen-change check, ui_run_steps, click log"
 }
