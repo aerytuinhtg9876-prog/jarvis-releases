@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.0.2",
+  "versionCode": 36,
+  "versionName": "2.0.15",
   "apkUrl": "https://github.com/aerytuinhtg9876-prog/jarvis-releases/releases/latest/download/jarvis.apk",
-  "changelog": "Accessibility click verified: multi-method taps, screen-change check, ui_run_steps, click log"
+  "changelog": "Click fix: verified clicks (screen-change check, fallback methods), screenshot-grid fallback, ui_run_steps fast multi-step, ui_read_screen, sensitive-button confirmation, ClickLog"
 }
